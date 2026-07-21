@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fa" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daxy – Kitty</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+  <div class="frame">
+    <div class="hero">
+      <!-- نوار ناوبری -->
+      <div class="nav">
+        <div class="nav-left">
+          <!-- آیکن منو -->
+          <svg class="icon" viewBox="0 0 24 24" aria-label="menu">
+            <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+
+        <ul class="menu">
+          <li><a href="#">Shirts</a></li>
+          <li><a href="#">Bags</a></li>
+          <li class="brand">DAXY</li>
+          <li class="dropdown">
+            <a href="#" id="dropdownBtn">Gifts</a>
+            <ul class="dropdown-menu" id="dropdownMenu">
+              <li><a href="#">For Her</a></li>
+              <li><a href="#">For Him</a></li>
+              <li><a href="#">For Cats</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Toys</a></li>
+        </ul>
+
+        <div class="nav-right">
+          <!-- آیکن سبد -->
+          <svg class="icon" viewBox="0 0 24 24" aria-label="cart">
+            <path d="M6 6h15l-2 9H8L6 6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="9" cy="20" r="1.8" fill="currentColor"/>
+            <circle cx="18" cy="20" r="1.8" fill="currentColor"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- گربه -->
+      <div class="cat-wrap" aria-hidden="true">
+        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+          <path d="M130 260 C150 160, 220 100, 300 120 C380 100, 450 160, 470 260 C480 320, 440 360, 300 360 C160 360, 120 320, 130 260 Z" fill="#000"/>
+          <path d="M185 140 L130 40 L150 180 Z" fill="#000"/>
+          <path d="M415 140 L470 40 L450 180 Z" fill="#000"/>
+          <circle cx="250" cy="230" r="32" fill="#f5efcf"/>
+          <circle cx="350" cy="230" r="32" fill="#f5efcf"/>
+          <circle cx="265" cy="220" r="10" fill="#000" opacity=".9"/>
+          <circle cx="365" cy="220" r="10" fill="#000" opacity=".9"/>
+          <circle cx="258" cy="214" r="4" fill="#fff" opacity=".9"/>
+          <circle cx="358" cy="214" r="4" fill="#fff" opacity=".9"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- کارت متن -->
+    <section class="card">
+      <p class="eyebrow">Cat</p>
+      <h1>KITTY</h1>
+      <p class="para">
+        A ghost, though invisible, still is like a place your sight can knock on, echoing; but here within this thick black pelt, your strongest gaze will be absorbed and utterly disappear.
+      </p>
+      <p class="para">
+        When nothing else can ease her, she charges into her dark night.
+      </p>
+    </section>
+  </div>
+
+  <!-- اسکریپت منوی کشویی -->
+  <script>
+    const dropdownBtn = document.getElementById("dropdownBtn");
+    const dropdownMenu = document.getElementById("dropdownMenu");
+
+    dropdownBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      dropdownMenu.style.display = dropdownMenu.style.display === "block" ? "none" : "block";
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!dropdownBtn.contains(e.target) && !dropdownMenu.contains(e.target)) {
+        dropdownMenu.style.display = "none";
+      }
+    });
+  </script>
+</body>
+</html>
